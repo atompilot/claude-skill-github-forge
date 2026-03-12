@@ -1,0 +1,15 @@
+{
+  "name": "claude-skill-github-forge",
+  "owner": {
+    "name": "atompilot",
+    "url": "https://github.com/atompilot"
+  },
+  "plugins": [
+    {
+      "name": "claude-skill-github-forge",
+      "source": "./",
+      "description": "Forge and publish a complete open-source Claude Code skill project on GitHub",
+      "version": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "claude-skill-github-forge",
+  "version": "0.1.0",
+  "description": "Scaffold and publish a new open-source Claude Code skill from a use case description",
+  "author": {
+    "name": "atompilot",
+    "url": "https://github.com/atompilot"
+  }
+}
